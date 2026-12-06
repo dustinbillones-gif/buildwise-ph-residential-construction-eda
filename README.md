@@ -4,22 +4,22 @@
 
 **Capstone Project — Exploratory Data Analysis & Data Preparation Phase**
 
-BuildWise is a preliminary construction cost and schedule estimation tool designed for small-to-medium contractors and builders in the Philippines. This repository contains the **Exploratory Data Analysis (EDA)** workflow and data preparation pipeline for **small residential projects** (*Single-Detached House*, *Townhouse*, and *Duplex*) in Philippine Pesos (PHP).
+BuildWise is a preliminary construction cost and schedule estimation tool designed for small-to-medium contractors and builders in the Philippines. This repository contains the Exploratory Data Analysis (EDA) and data preparation work for small residential projects (Single-Detached House, Townhouse, and Duplex) in Philippine Pesos (PHP).
 
 ---
 
 ## Executive Summary
 
-* **Filtered Dataset:** **806 small residential project records** (filtered from 1,000 synthetic Philippine residential projects after removing *Low-Rise Apartment* and *Residential Condominium* rows to focus on small-scale residential builds).
-* **Strongest Cost Drivers:** `finish_tier` (*Low-Cost*, *Mid-Range*, *High-End*) and `project_scope` (*Shell and Core* / *Renovation* vs. full builds) explain the largest share of unit cost (`estimated_cost_per_sqm_php`) variation.
-* **Small-Crew Schedule Realism:** Durations reflect small-contractor crew sizes and sequential workflows rather than large developer crews.
-* **Model Readiness:** Confirmed zero duplicate `(project_id, estimated_total_cost_php)` pairs, audited category counts and zero-count storey/type combinations, and removed temporary EDA helper columns (`resid_after_tier_scope`, `log_cost_per_sqm`) before exporting.
+* Filtered 1,000 synthetic Philippine residential project records down to **806 small residential records** by removing Low-Rise Apartment and Residential Condominium entries.
+* Identified `finish_tier` (Low-Cost, Mid-Range, High-End) and `project_scope` (such as Shell and Core, Renovation, or complete/turnkey builds) as the strongest drivers of cost per square meter.
+* Calibrated project durations around small-contractor crew sizes and sequential workflows rather than large developer crews.
+* Checked for duplicate project IDs/totals, audited category counts and zero-count storey/type combinations, reviewed top floor-area and cost-per-sqm rows, and removed temporary EDA columns before modeling.
 
 ---
 
 ## EDA Visual Dashboard
 
-### 1. Project Mix & Dataset Volume (Bar Chart)
+### 1. Project Count by Residential Type (Bar Chart)
 
 ```mermaid
 xychart-beta
