@@ -16,6 +16,7 @@ BuildWise is a preliminary construction cost and schedule estimation tool design
 ---
 
 ## Data Source
+* Download here: https://github.com/dustinbillones-gif/ph-residential-construction-eda/blob/main/BuildWise_Philippine_Residential_Projects-v2.csv
 
 * **Input Dataset:** `BuildWise_Philippine_Residential_Projects-v2.csv` (1,000 synthetic Philippine residential construction records generated with seed `42` and schedule values updated with seed `108` for small-contractor crew capacity), narrowed to **806 rows** covering *Single-Detached House*, *Townhouse*, and *Duplex* builds.
 * **Reference & Modeling Basis:** Regional cost multipliers and baseline construction rates are benchmark-calibrated around Philippine construction references—including Philippine Statistics Authority (PSA) construction statistics and materials price indices, DPWH Construction Materials Price Data (CMPD), and DOLE/NWPC regional wage spreads—combined with explicit synthetic modeling assumptions and controlled random variance.
